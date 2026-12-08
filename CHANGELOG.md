@@ -9,7 +9,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ### TODO: add at least one Added, Changed, Deprecated, Removed, Fixed or Security section
 
-## [5.0.0] 2026-09-04
+## [5.0.0] 2026-09-04 - not shipped yet
 
 ### Changed
 
@@ -27,7 +27,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - GraphParameterType.autocomplete: results are now sorted by label and only include graphs matching all given query terms, instead of an unsorted, non-deterministic order matching any single term
 
 
-## [4.20.0] 2026-08-14 - shipped with DI v26.2.0
+## [4.20.0] 2026-08-14 - shipped with DI v26.2.0 and DI v26.3.0
 
 ### Added
 
